@@ -9,19 +9,19 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        night: '#0C1C13',
+        night: '#0B2416',
         green: {
-          900: '#102A1C',
-          800: '#163A29',
-          700: '#1F4D38',
-          600: '#2C5E45',
+          900: '#0F3A22',
+          800: '#14472A',
+          700: '#1C5A36',
+          600: '#2A6D45',
         },
         gold: {
-          DEFAULT: '#CBA24E',
-          300: '#E0C079',
-          100: '#F2E5C3',
+          DEFAULT: '#C48F2A',
+          300: '#D9A441',
+          100: '#F0DFB4',
         },
-        cream: '#FAF3E7',
+        cream: '#FAF7F0',
         ivory: '#FFFCF5',
         wheat: '#C9A86B',
         ink: '#172419',

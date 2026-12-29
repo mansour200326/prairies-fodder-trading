@@ -1,56 +1,59 @@
 'use client';
 
-import { useEffect, useRef } from 'react';
+import Image from 'next/image';
 import { motion, useReducedMotion, type Variants } from 'framer-motion';
 import { useTranslations } from 'next-intl';
-import { heroHills } from '@/lib/data';
-import { HeroWheat } from './HeroWheat';
 
 export function Hero() {
   const t = useTranslations('hero');
   const reduceMotion = useReducedMotion();
-  const sunRef = useRef<HTMLDivElement>(null);
-
-  // Light parallax on the sun, matching the demo.
-  useEffect(() => {
-    if (reduceMotion) return;
-    const sun = sunRef.current;
-    if (!sun) return;
-    const onScroll = () => {
-      const y = window.scrollY;
-      if (y < 900) sun.style.transform = `translateY(${y * 0.18}px)`;
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, [reduceMotion]);
 
   const container: Variants = {
     hidden: {},
     show: {
-      transition: { staggerChildren: 0.15, delayChildren: 0.15 },
+      transition: { staggerChildren: 0.12, delayChildren: 0.08 },
     },
   };
   const item: Variants = {
-    hidden: { opacity: 0, y: 26 },
+    hidden: { opacity: 0, y: 22 },
     show: {
       opacity: 1,
       y: 0,
-      transition: { duration: 0.9, ease: [0.2, 0.8, 0.2, 1] },
+      transition: { duration: 0.85, ease: [0.2, 0.8, 0.2, 1] },
     },
   };
 
   return (
     <section className="hero" id="top">
-      <div className="hero-sun" ref={sunRef} aria-hidden="true" />
-      <div className="hero-grain" aria-hidden="true" />
+      <div className="hero-media" aria-hidden="true">
+        <Image
+          src="/images/hero-field.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="hero-photo"
+        />
+        <div className="hero-shade" />
+      </div>
 
-      <div className="wrap">
+      <div className="wrap hero-grid">
         <motion.div
           className="hero-inner"
           variants={container}
           initial={reduceMotion ? false : 'hidden'}
           animate="show"
         >
+          <motion.div className="hero-lockup" variants={item}>
+            <Image
+              src="/brand/lockup-light.png"
+              alt="Prairies Fodder Trading — سهول"
+              width={280}
+              height={248}
+              priority
+              className="hero-lockup-img"
+            />
+          </motion.div>
           <motion.span className="eyebrow" variants={item}>
             {t('eyebrow')}
           </motion.span>
@@ -71,21 +74,11 @@ export function Hero() {
               {t('ctaSecondary')}
             </a>
           </motion.div>
+          <motion.p className="hero-legal" variants={item}>
+            {t('legal')}
+          </motion.p>
         </motion.div>
       </div>
-
-      <HeroWheat />
-
-      <svg
-        className="hero-hills"
-        viewBox="0 0 1440 280"
-        preserveAspectRatio="none"
-        aria-hidden="true"
-      >
-        {heroHills.map((hill, i) => (
-          <path key={i} d={hill.d} fill={hill.fill} opacity={hill.opacity} />
-        ))}
-      </svg>
 
       <div className="scroll-cue" aria-hidden="true">
         <span>{t('scroll')}</span>

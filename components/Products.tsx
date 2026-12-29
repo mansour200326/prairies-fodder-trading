@@ -1,6 +1,6 @@
+import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { products } from '@/lib/data';
-import { ProductIcons } from './icons';
 import { Reveal } from './ui/Reveal';
 
 export function Products() {
@@ -16,33 +16,31 @@ export function Products() {
         </Reveal>
 
         <div className="prod-grid">
-          {products.map((product, i) => {
-            const Icon = ProductIcons[product.icon];
-            const specLabels = t.raw(`items.${product.id}.specs`) as string[];
-
-            return (
-              <Reveal key={product.id} delay={(i % 3) * 0.08}>
-                <article className="prod">
-                  <div className="ic">
-                    <Icon />
-                  </div>
+          {products.map((product, i) => (
+            <Reveal key={product.id} delay={(i % 3) * 0.07}>
+              <article className="prod">
+                <div className="prod-photo">
+                  <Image
+                    src={product.image}
+                    alt={product.imageAlt}
+                    fill
+                    sizes="(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 33vw"
+                  />
+                </div>
+                <div className="prod-body">
                   <h3>{product.name}</h3>
                   <div className="ar" lang="ar">
                     {product.arabicName}
                   </div>
                   <p>{t(`items.${product.id}.desc`)}</p>
-                  <div className="specs">
-                    {product.specValues.map((value, idx) => (
-                      <div className="spec" key={idx}>
-                        <b>{value}</b>
-                        <span>{specLabels[idx]}</span>
-                      </div>
-                    ))}
+                  <div className="prod-meta">
+                    <span>{t(`items.${product.id}.form`)}</span>
+                    <a href="#contact">{t('enquire')}</a>
                   </div>
-                </article>
-              </Reveal>
-            );
-          })}
+                </div>
+              </article>
+            </Reveal>
+          ))}
         </div>
       </div>
     </section>

@@ -8,6 +8,7 @@ interface QuotePayload {
   company?: string;
   contact: string;
   animal?: string;
+  volume?: string;
   message?: string;
   locale?: string;
 }
@@ -31,7 +32,6 @@ export async function POST(request: Request) {
   const name = body.name?.trim();
   const contact = body.contact?.trim();
 
-  // Server-side validation mirrors the client.
   if (!name || !contact) {
     return NextResponse.json(
       { error: 'Name and a contact method are required.' },
@@ -41,27 +41,28 @@ export async function POST(request: Request) {
 
   const company = body.company?.trim() || '—';
   const animal = body.animal?.trim() || '—';
+  const volume = body.volume?.trim() || '—';
   const message = body.message?.trim() || '—';
   const locale = body.locale === 'ar' ? 'ar' : 'en';
 
-  const toEmail = process.env.QUOTE_TO_EMAIL || 'hello@prairiesfodder.ae';
+  const toEmail = process.env.QUOTE_TO_EMAIL || 'info@prairiesfodder.ae';
   const fromEmail =
     process.env.QUOTE_FROM_EMAIL || 'Prairies Fodder <onboarding@resend.dev>';
   const apiKey = process.env.RESEND_API_KEY;
 
   const summary = [
-    `New quote request (${locale.toUpperCase()})`,
+    `New wholesale enquiry (${locale.toUpperCase()})`,
     '',
     `Name:    ${name}`,
     `Company: ${company}`,
     `Contact: ${contact}`,
     `Animal:  ${animal}`,
+    `Volume:  ${volume}`,
     '',
     'Message:',
     message,
   ].join('\n');
 
-  // Graceful no-op when no API key is configured (local dev / preview).
   if (!apiKey) {
     console.info(
       '[quote] RESEND_API_KEY not set — logging submission:\n',
@@ -73,12 +74,13 @@ export async function POST(request: Request) {
   try {
     const resend = new Resend(apiKey);
     const html = `
-      <h2>New quote request</h2>
+      <h2>New wholesale enquiry</h2>
       <table cellpadding="6" style="border-collapse:collapse;font-family:sans-serif">
         <tr><td><strong>Name</strong></td><td>${escapeHtml(name)}</td></tr>
         <tr><td><strong>Company / farm</strong></td><td>${escapeHtml(company)}</td></tr>
         <tr><td><strong>Email / WhatsApp</strong></td><td>${escapeHtml(contact)}</td></tr>
         <tr><td><strong>Animal type</strong></td><td>${escapeHtml(animal)}</td></tr>
+        <tr><td><strong>Volume / packing</strong></td><td>${escapeHtml(volume)}</td></tr>
         <tr><td valign="top"><strong>Message</strong></td><td>${escapeHtml(message).replace(/\n/g, '<br>')}</td></tr>
         <tr><td><strong>Locale</strong></td><td>${locale}</td></tr>
       </table>
@@ -88,7 +90,7 @@ export async function POST(request: Request) {
       from: fromEmail,
       to: [toEmail],
       replyTo: contact.includes('@') ? contact : undefined,
-      subject: `Quote request — ${name}${company !== '—' ? ` (${company})` : ''}`,
+      subject: `Wholesale enquiry — ${name}${company !== '—' ? ` (${company})` : ''}`,
       text: summary,
       html,
     });

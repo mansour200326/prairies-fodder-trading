@@ -2,7 +2,7 @@
   "name": "prairies-fodder-trading",
   "version": "1.0.0",
   "private": true,
-  "description": "Production website for Prairies Fodder Trading (سهول) — premium animal-fodder trading, Dubai.",
+  "description": "Production website for PRAIRIES FODDER TRADING - L.L.C - S.P.C (سهول) — wholesale fodder trading, Abu Dhabi.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

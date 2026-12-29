@@ -39,8 +39,8 @@ export async function generateMetadata({
       'hay',
       'alfalfa',
       'Rhodes grass',
-      'Timothy hay',
-      'Dubai',
+      'wholesale fodder',
+      'Abu Dhabi',
       'UAE',
       'GCC',
       'horses',
@@ -49,6 +49,7 @@ export async function generateMetadata({
       'poultry',
       'سهول',
       'أعلاف',
+      'أبوظبي',
     ],
     alternates: {
       canonical: locale === routing.defaultLocale ? '/' : `/${locale}`,
@@ -61,7 +62,7 @@ export async function generateMetadata({
     openGraph: {
       type: 'website',
       siteName: 'Prairies Fodder Trading',
-      locale: locale === 'ar' ? 'ar_AE' : 'en_US',
+      locale: locale === 'ar' ? 'ar_AE' : 'en_AE',
       url:
         locale === routing.defaultLocale ? SITE_URL : `${SITE_URL}/${locale}`,
       title: t('title'),
@@ -73,8 +74,11 @@ export async function generateMetadata({
       description: t('description'),
     },
     icons: {
-      icon: [{ url: '/icon.svg', type: 'image/svg+xml' }],
-      apple: '/icon.svg',
+      icon: [
+        { url: '/brand/favicon.png', type: 'image/png' },
+        { url: '/icon.png', type: 'image/png' },
+      ],
+      apple: '/apple-touch-icon.png',
     },
     robots: { index: true, follow: true },
   };
@@ -100,6 +104,9 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} dir={dir} className={fontVariables}>
       <body>
+        <noscript>
+          <style>{`[data-reveal]{opacity:1!important;transform:none!important}`}</style>
+        </noscript>
         <NextIntlClientProvider messages={messages}>
           {children}
         </NextIntlClientProvider>

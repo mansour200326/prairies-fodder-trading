@@ -1,144 +1,171 @@
 {
   "meta": {
-    "title": "Prairies Fodder Trading — The finest forage on earth, delivered to the Gulf",
-    "description": "Prairies Fodder Trading sources lab-tested premium hay, grasses and feed from the world's best growing regions — precision-baled and delivered fresh to stables, farms and racing stables across the UAE and GCC."
+    "title": "Prairies Fodder Trading — Wholesale fodder from Abu Dhabi",
+    "description": "PRAIRIES FODDER TRADING - L.L.C - S.P.C supplies hay, forage and feed for horses, livestock, camels and poultry from Abu Dhabi across the UAE and GCC."
   },
   "nav": {
-    "about": "About",
+    "about": "The house",
+    "sectors": "Sectors",
     "forage": "Forage",
-    "fieldToFeed": "Field to Feed",
-    "sourcing": "Sourcing",
-    "weServe": "We Serve",
-    "contact": "Contact",
+    "supply": "Supply",
+    "contact": "Enquire",
     "requestQuote": "Request a quote",
     "menu": "Menu",
     "switchLanguage": "Switch language",
     "langLabel": "عربي",
-    "home": "Prairies Fodder Trading home"
+    "home": "Prairies Fodder Trading home",
+    "skip": "Skip to content"
   },
   "hero": {
-    "eyebrow": "Sourced worldwide · Delivered across the GCC",
-    "title": "Feed from the<br></br>finest <accent>plains.</accent>",
-    "sub": "Prairies sources lab-tested premium hay, grasses and feed from the world's best growing regions — precision-baled and delivered fresh to stables, farms and racing stables across the UAE and the wider Gulf.",
+    "eyebrow": "Abu Dhabi · Wholesale of fodder",
+    "title": "Feed worthy of the<br></br>animals you <accent>keep.</accent>",
+    "sub": "Prairies Fodder Trading — سهول — supplies hay, forage and feed in wholesale quantities for stables, farms and traders across the UAE and the wider GCC.",
     "ctaPrimary": "Request a quote",
-    "ctaSecondary": "Explore our forage",
-    "scroll": "Scroll"
+    "ctaSecondary": "View the range",
+    "scroll": "Scroll",
+    "legal": "PRAIRIES FODDER TRADING - L.L.C - S.P.C"
   },
-  "stats": {
-    "countries": "Source countries",
-    "grades": "Forage grades",
-    "turnaround": "Quote turnaround",
-    "tested": "Lab-tested & traceable"
+  "capabilities": {
+    "label": "How we trade",
+    "items": {
+      "house": {
+        "title": "Abu Dhabi house",
+        "desc": "A wholesale fodder trading company based in Abu Dhabi."
+      },
+      "bales": {
+        "title": "Bulk bales",
+        "desc": "Hay and forage supplied in the volumes working stables and farms require."
+      },
+      "containers": {
+        "title": "Containerised supply",
+        "desc": "Import and wholesale movement of fodder for trade buyers."
+      },
+      "gcc": {
+        "title": "UAE & GCC",
+        "desc": "Distribution for customers across the Emirates and the wider Gulf."
+      }
+    }
   },
   "about": {
-    "eyebrow": "Who we are",
-    "title": "Rooted in the land,<br></br>trusted by the herd.",
-    "lead": "We don't just move bales. We protect the health of every animal that depends on them.",
-    "p1": "Prairies Fodder Trading is a Dubai-based supplier of premium animal fodder. We bring together carefully sourced hay, grasses and feed from trusted growers across the world's finest forage regions — and deliver them, consistently and on time, to the stables and farms that depend on them.",
-    "p2": "Every batch is selected for nutrition, freshness and consistency, lab-tested on intake, and traceable from field to gate — because the animals you care for deserve nothing less.",
-    "quote": "The best feed isn't found. It's selected, tested, and protected — bale by bale.",
-    "quoteCite": "— The Prairies standard"
+    "eyebrow": "The house",
+    "title": "A trading house<br></br>for the Gulf herd.",
+    "lead": "Prairies exists to put reliable fodder in the hands of the people who feed horses, livestock, camels and poultry.",
+    "p1": "PRAIRIES FODDER TRADING - L.L.C - S.P.C is an Abu Dhabi company engaged in the wholesale of fodder. We trade hay, grasses, grain and feed for customers who buy in quantity — stables, farms, and commercial buyers across the UAE and GCC.",
+    "p2": "The crest carries the animals we serve: the horse, the ram, the camel and the rooster, gathered around quality fodder. That is the work of the house — straightforward supply, clearly specified, and quoted against what you actually need.",
+    "legalLabel": "Registered name",
+    "legalName": "PRAIRIES FODDER TRADING - L.L.C - S.P.C",
+    "placeLabel": "Place of business",
+    "place": "Abu Dhabi, United Arab Emirates",
+    "activityLabel": "Activity",
+    "activity": "Wholesale of fodder trading"
+  },
+  "sectors": {
+    "eyebrow": "Who we serve",
+    "title": "Five sectors. One supply.",
+    "intro": "The same marks that sit beneath the crest — quality fodder, horses, livestock, camels and poultry.",
+    "items": {
+      "qualityFodder": {
+        "name": "Quality Fodder",
+        "desc": "Hay, grasses and forage selected for wholesale buyers who need consistent supply."
+      },
+      "horses": {
+        "name": "Horses",
+        "desc": "Forage for stables and equine operations, from everyday hay to more particular grades."
+      },
+      "livestock": {
+        "name": "Livestock",
+        "desc": "Roughage and feed for cattle, sheep and mixed herds kept at farm scale."
+      },
+      "camels": {
+        "name": "Camels",
+        "desc": "Bulk fodder suited to camel holdings across the UAE and the Gulf."
+      },
+      "poultry": {
+        "name": "Poultry",
+        "desc": "Feed lines for poultry operations that buy on a wholesale footing."
+      }
+    }
   },
   "products": {
-    "eyebrow": "Our forage",
-    "title": "Premium feed, graded and tested.",
-    "intro": "From high-protein hay for performance horses to bulk roughage for livestock and camels — sourced clean, baled tight, every grade documented.",
+    "eyebrow": "The range",
+    "title": "Forage and feed, traded wholesale.",
+    "intro": "Tell us the grade, packing and volume you need. Specifications are confirmed against the lot on offer — we do not publish figures we cannot stand behind.",
+    "enquire": "Enquire about this line",
     "items": {
       "alfalfa": {
-        "desc": "High-protein, leafy and energy-rich — the gold standard for performance horses and dairy herds.",
-        "specs": ["Protein", "Moisture", "Compressed"]
+        "desc": "Leafy lucerne hay for horses and dairy herds that want a richer forage.",
+        "form": "Bales · bulk"
       },
       "rhodes": {
-        "desc": "The Gulf's everyday roughage — clean, palatable and low-dust, ideal for camels and general livestock.",
-        "specs": ["Protein", "Dust", "Loads"]
+        "desc": "A Gulf staple roughage for camels, livestock and everyday feeding.",
+        "form": "Bales · bulk"
       },
       "timothy": {
-        "desc": "Low-protein, high-fibre forage supporting steady digestion — a stable favourite for mature horses.",
-        "specs": ["Protein", "Fibre", "Grade"]
+        "desc": "A finer hay favoured by stables looking for a cleaner, higher-fibre forage.",
+        "form": "Bales"
       },
       "oatBarley": {
-        "desc": "Whole-grain energy feed and hay — a reliable source of fibre and condition for working animals.",
-        "specs": ["Protein", "Profile", "Forms"]
+        "desc": "Hay and grain for condition, fibre and working animals.",
+        "form": "Hay · grain"
       },
       "strawBran": {
-        "desc": "Cost-effective bedding and fibre, plus protein-rich bran — versatile staples for any farm.",
-        "specs": ["Pricing", "+ Feed", "Supply"]
+        "desc": "Wheat straw for bedding and fibre, with bran as a complementary feed.",
+        "form": "Bales · bags"
       },
       "compound": {
-        "desc": "Balanced, formulated pellets and mixes for poultry and livestock — consistent nutrition in every bag.",
-        "specs": ["Formula", "Form", "Packing"]
+        "desc": "Compound feeds and mixes for poultry and livestock, supplied bagged.",
+        "form": "Bagged"
       }
     }
   },
-  "journey": {
-    "eyebrow": "From field to feed",
-    "title": "Five steps. Full traceability.",
-    "intro": "Every bale we deliver can be traced back to the field it came from — and through every check along the way.",
+  "supply": {
+    "eyebrow": "Wholesale supply",
+    "title": "From enquiry to the yard.",
+    "intro": "A short, clear path for trade buyers. No theatre — just the information we need to quote.",
     "steps": {
-      "source": {
-        "title": "Source & select",
-        "desc": "We hand-pick growers across the world's best forage regions."
+      "enquire": {
+        "title": "Enquire",
+        "desc": "Write with the animal, the forage and the volume you have in mind."
       },
-      "test": {
-        "title": "Lab test & grade",
-        "desc": "Protein, moisture and cleanliness verified on intake."
+      "specify": {
+        "title": "Specify",
+        "desc": "We confirm packing, grade and how the goods should move."
       },
-      "compress": {
-        "title": "Compress & bale",
-        "desc": "Double-compressed and sealed for freshness and freight."
+      "quote": {
+        "title": "Quote",
+        "desc": "You receive availability and pricing against that specification."
       },
-      "store": {
-        "title": "Store & protect",
-        "desc": "Climate-aware warehousing keeps every batch in condition."
-      },
-      "deliver": {
-        "title": "Deliver to your gate",
-        "desc": "On-time delivery across the Emirates and the Gulf."
+      "supply": {
+        "title": "Supply",
+        "desc": "Goods move as bulk bales or containerised wholesale supply across the UAE and GCC."
       }
-    }
-  },
-  "origins": {
-    "eyebrow": "Global sourcing",
-    "title": "The world's best fields, one trusted hub.",
-    "intro": "Drought, season, freight — single-origin supply is fragile. We hold relationships across multiple continents so your feed keeps arriving, whatever the market does.",
-    "mapLabel": "Sourcing routes converging on Dubai"
-  },
-  "serve": {
-    "eyebrow": "Who we feed",
-    "title": "Built for every animal you raise.",
-    "intro": "One supplier for the whole operation — matched forage for the needs of each animal."
-  },
-  "trust": {
-    "items": {
-      "quality": {
-        "title": "Lab-tested quality",
-        "desc": "Moisture, protein and cleanliness checked on every intake."
+    },
+    "notes": {
+      "bales": {
+        "title": "Bulk bales",
+        "desc": "Round and square bales for stables and farms that buy by the load."
       },
-      "traceability": {
-        "title": "Full traceability",
-        "desc": "Every bale traceable back to the field it was grown in."
+      "import": {
+        "title": "Import & wholesale",
+        "desc": "Fodder traded for buyers who need volume, not a retail sack."
       },
-      "storage": {
-        "title": "Climate-aware storage",
-        "desc": "Covered warehousing built for Gulf conditions."
-      },
-      "logistics": {
-        "title": "GCC-wide logistics",
-        "desc": "Reliable delivery network across the Emirates and beyond."
+      "distribution": {
+        "title": "UAE & GCC distribution",
+        "desc": "Supply arranged from Abu Dhabi for customers across the Emirates and the Gulf."
       }
     }
   },
   "quote": {
-    "eyebrow": "Let's talk",
+    "eyebrow": "Wholesale enquiry",
     "title": "Request a quote.",
-    "sub": "Tell us what you feed and how much you need. We'll come back with availability and pricing — usually within 24 hours.",
+    "sub": "Share what you feed, how it should be packed, and the volume you need. We will reply with availability and pricing.",
     "contact": {
-      "phone": "+971 4 000 0000",
-      "phoneLabel": "Sales & quotes",
-      "email": "hello@prairiesfodder.ae",
-      "emailLabel": "General enquiries",
-      "location": "Dubai, United Arab Emirates",
-      "locationLabel": "Warehouse & head office"
+      "email": "info@prairiesfodder.ae",
+      "emailLabel": "Public enquiries",
+      "direct": "mansouralkouwatli@prairiesfodder.ae",
+      "directLabel": "Direct contact",
+      "location": "Abu Dhabi, United Arab Emirates",
+      "locationLabel": "PRAIRIES FODDER TRADING - L.L.C - S.P.C"
     },
     "form": {
       "name": "Full name",
@@ -152,23 +179,32 @@
         "poultry": "Poultry",
         "mixed": "Mixed"
       },
+      "volume": "Volume / packing",
+      "volumePlaceholder": "e.g. 20 tonnes, container, weekly bales",
       "message": "What do you need?",
-      "submit": "Send request",
+      "submit": "Send enquiry",
       "sending": "Sending…",
-      "note": "We typically reply within 24 hours. No spam, ever.",
+      "note": "Enquiries go to info@prairiesfodder.ae.",
       "errorName": "Please enter your name.",
       "errorContact": "Please enter an email or WhatsApp number.",
       "errorGeneric": "Something went wrong. Please try again or email us directly.",
-      "successTitle": "Request received",
-      "successBody": "Thanks for reaching out — we've got your request and will reply within 24 hours.",
-      "successAgain": "Send another request"
+      "successTitle": "Enquiry received",
+      "successBody": "Thank you. We have your request and will reply with availability and pricing.",
+      "successAgain": "Send another enquiry"
     }
   },
   "footer": {
-    "tagline": "Premium fodder for horses, livestock, camels and poultry — sourced worldwide, lab-tested, delivered across the Gulf.",
+    "tagline": "Wholesale hay, forage and feed for horses, livestock, camels and poultry — from Abu Dhabi to the UAE and GCC.",
     "exploreHeading": "Explore",
     "contactHeading": "Contact",
-    "locationShort": "Dubai, UAE",
-    "rights": "All rights reserved."
+    "locationShort": "Abu Dhabi, UAE",
+    "rights": "All rights reserved.",
+    "legal": "PRAIRIES FODDER TRADING - L.L.C - S.P.C"
+  },
+  "notFound": {
+    "eyebrow": "404",
+    "title": "Page not found",
+    "body": "The page you are looking for has moved or never existed.",
+    "home": "Back home"
   }
 }
