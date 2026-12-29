@@ -1,19 +1,17 @@
 'use client';
 
 import { useEffect, useState } from 'react';
-import Image from 'next/image';
 import { useTranslations } from 'next-intl';
 import { Link, usePathname, useRouter } from '@/i18n/navigation';
 import { useLocale } from 'next-intl';
 import { GlobeIcon, MenuIcon, CloseIcon } from './icons';
-import logo from '@/public/logo.png';
+import { BrandMark } from './BrandMark';
 
 const navItems = [
   { href: '#about', key: 'about' },
+  { href: '#sectors', key: 'sectors' },
   { href: '#products', key: 'forage' },
-  { href: '#journey', key: 'fieldToFeed' },
-  { href: '#origins', key: 'sourcing' },
-  { href: '#serve', key: 'weServe' },
+  { href: '#supply', key: 'supply' },
   { href: '#contact', key: 'contact' },
 ] as const;
 
@@ -26,41 +24,51 @@ export function Header() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40);
+    const onScroll = () => setScrolled(window.scrollY > 28);
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
+
+  useEffect(() => {
+    document.body.style.overflow = menuOpen ? 'hidden' : '';
+    return () => {
+      document.body.style.overflow = '';
+    };
+  }, [menuOpen]);
+
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setMenuOpen(false);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [menuOpen]);
 
   const switchLanguage = () => {
     const next = locale === 'en' ? 'ar' : 'en';
     router.replace(pathname, { locale: next });
   };
 
+  const tone = scrolled || menuOpen ? 'dark' : 'light';
+
   return (
     <header
-      className={['site-header', scrolled && 'scrolled']
+      className={['site-header', scrolled && 'scrolled', menuOpen && 'menu-open']
         .filter(Boolean)
         .join(' ')}
     >
+      <a className="skip-link" href="#main">
+        {t('skip')}
+      </a>
       <div className="wrap nav">
         <Link href="/" className="brand" aria-label={t('home')}>
-          <span className="logo-pill">
-            <Image
-              src={logo}
-              alt="Prairies Fodder Trading"
-              height={42}
-              priority
-              sizes="120px"
-              style={{ height: 42, width: 'auto' }}
-            />
-          </span>
+          <BrandMark tone={tone} compact />
         </Link>
 
         <nav
-          className={['nav-links', menuOpen && 'open']
-            .filter(Boolean)
-            .join(' ')}
+          className={['nav-links', menuOpen && 'open'].filter(Boolean).join(' ')}
           id="navlinks"
           aria-label="Primary"
         >
@@ -73,6 +81,13 @@ export function Header() {
               {t(item.key)}
             </a>
           ))}
+          <a
+            href="#contact"
+            className="btn btn-gold nav-cta-mobile"
+            onClick={() => setMenuOpen(false)}
+          >
+            {t('requestQuote')}
+          </a>
         </nav>
 
         <div className="nav-right">

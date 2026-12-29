@@ -46,6 +46,7 @@ export function QuoteForm() {
           company: (data.get('company') as string)?.trim() || '',
           contact,
           animal: data.get('animal') as string,
+          volume: (data.get('volume') as string)?.trim() || '',
           message: (data.get('message') as string)?.trim() || '',
           locale,
         }),
@@ -157,6 +158,16 @@ export function QuoteForm() {
             ))}
           </select>
         </div>
+      </div>
+
+      <div className="field">
+        <label htmlFor="qf-volume">{t('volume')}</label>
+        <input
+          id="qf-volume"
+          name="volume"
+          type="text"
+          placeholder={t('volumePlaceholder')}
+        />
       </div>
 
       <div className="field">

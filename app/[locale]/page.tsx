@@ -1,13 +1,11 @@
 import { setRequestLocale } from 'next-intl/server';
 import { Header } from '@/components/Header';
 import { Hero } from '@/components/Hero';
-import { StatsBand } from '@/components/StatsBand';
+import { Capabilities } from '@/components/Capabilities';
 import { About } from '@/components/About';
+import { Sectors } from '@/components/Sectors';
 import { Products } from '@/components/Products';
-import { Journey } from '@/components/Journey';
-import { Origins } from '@/components/Origins';
-import { Serve } from '@/components/Serve';
-import { TrustStrip } from '@/components/TrustStrip';
+import { Supply } from '@/components/Supply';
 import { Quote } from '@/components/Quote';
 import { Footer } from '@/components/Footer';
 
@@ -22,15 +20,13 @@ export default async function HomePage({
   return (
     <>
       <Header />
-      <main>
+      <main id="main">
         <Hero />
-        <StatsBand />
+        <Capabilities />
         <About />
+        <Sectors />
         <Products />
-        <Journey />
-        <Origins />
-        <Serve />
-        <TrustStrip />
+        <Supply />
         <Quote />
       </main>
       <Footer />

@@ -1,12 +1,12 @@
 import Image from 'next/image';
 import { useTranslations } from 'next-intl';
-import logo from '@/public/logo.png';
+import { company } from '@/lib/data';
 
 const exploreLinks = [
   { href: '#about', key: 'about' },
+  { href: '#sectors', key: 'sectors' },
   { href: '#products', key: 'forage' },
-  { href: '#journey', key: 'fieldToFeed' },
-  { href: '#origins', key: 'sourcing' },
+  { href: '#supply', key: 'supply' },
 ] as const;
 
 export function Footer() {
@@ -20,16 +20,15 @@ export function Footer() {
       <div className="wrap">
         <div className="foot-top">
           <div className="foot-brand">
-            <span className="foot-logo">
-              <Image
-                src={logo}
-                alt="Prairies Fodder Trading"
-                height={46}
-                sizes="120px"
-                style={{ height: 46, width: 'auto' }}
-              />
-            </span>
+            <Image
+              src="/brand/lockup-light.png"
+              alt="Prairies Fodder Trading — سهول"
+              width={168}
+              height={148}
+              className="foot-logo"
+            />
             <p>{t('tagline')}</p>
+            <p className="foot-legal">{t('legal')}</p>
           </div>
 
           <div className="foot-cols">
@@ -43,19 +42,18 @@ export function Footer() {
             </div>
             <div className="foot-col">
               <h4>{t('contactHeading')}</h4>
-              <a href="#contact">{tQuote('phone')}</a>
-              <a href="#contact">{tQuote('email')}</a>
-              <a href="#contact">{t('locationShort')}</a>
+              <a href={`mailto:${company.email}`}>{tQuote('email')}</a>
+              <a href={`mailto:${company.directEmail}`}>{tQuote('direct')}</a>
+              <span>{t('locationShort')}</span>
             </div>
           </div>
         </div>
 
         <div className="foot-bottom">
           <span>
-            © {year} Prairies Fodder Trading · <span lang="ar">سهول</span>.{' '}
-            {t('rights')}
+            © {year} {t('legal')} · <span lang="ar">سهول</span>. {t('rights')}
           </span>
-          <span>Prairies Fodder Trading</span>
+          <span>{company.domain}</span>
         </div>
       </div>
     </footer>
